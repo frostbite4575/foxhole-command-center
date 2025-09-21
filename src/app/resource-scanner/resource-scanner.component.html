@@ -1,0 +1,19 @@
+<div class="hex-panel">
+  <h2>⛏️ Resource Scanner</h2>
+  
+  <select [(ngModel)]="selectedHex">
+    <option value="">Select hex to scan...</option>
+    <option *ngFor="let mapName of mapNames" [value]="mapName">
+      {{ mapName }}
+    </option>
+  </select>
+  
+  <button (click)="onScanResources()" [disabled]="!selectedHex || isLoading">
+    <span *ngIf="isLoading">🔄 Scanning...</span>
+    <span *ngIf="!isLoading">🔍 Scan Resources</span>
+  </button>
+  
+  <div class="resource-results">
+    <div *ngIf="resourceResults" [innerHTML]="resourceResults"></div>
+  </div>
+</div>

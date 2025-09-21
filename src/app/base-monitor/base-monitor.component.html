@@ -1,0 +1,13 @@
+<div class="hex-panel">
+  <h2>🎯 Base Monitor</h2>
+  <div class="status-line">
+    <span class="status-indicator status-active"></span>
+    <span>System Active</span>
+  </div>
+  <div class="war-info">
+    <div class="war-update">{{ monitoringStatus }}</div>
+    <div class="war-update">Last Check: <span class="timestamp">{{ lastUpdateTime }}</span></div>
+    <div class="war-update">Manual Updates Run: {{ manualUpdatesRun }}</div>
+  </div>
+  <button (click)="onManualUpdate()">Manual Update</button>
+</div>

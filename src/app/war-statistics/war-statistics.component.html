@@ -1,0 +1,20 @@
+<div class="hex-panel">
+  <h2>📊 War Statistics</h2>
+  <div class="war-info">
+    <div class="war-update">
+      Maps Monitored: 
+      <span *ngIf="mapsMonitored > 0">{{ mapsMonitored }}</span>
+      <span *ngIf="mapsMonitored === 0">Loading...</span>
+    </div>
+    <div class="war-update">
+      Last Check: <span class="timestamp">{{ lastCheck }}</span>
+    </div>
+    <div class="war-update">
+      Captures Detected: {{ capturesDetected }}
+    </div>
+    <div class="war-update" *ngIf="isMonitoring">
+      <span class="status-indicator status-active"></span>
+      System Monitoring Active
+    </div>
+  </div>
+</div>
